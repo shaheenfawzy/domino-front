@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+body {
+	margin: 0;
+	height: 100dvh;
+    background: #ffffff;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.81) 0%, rgba(4, 117, 32, 1) 68%);	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.domino {
+	width: 140px;
+	height: 280px;
+	background: #e1e1e1;
+	border: 5px solid #000;
+	border-radius: 15px;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+
+	.half {
+		flex: 1;
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-rows: repeat(3, 1fr);
+		padding: 10px;
+		position: relative; /* Delete it Later*/
+
+		.dot {
+			width: 22px;
+			height: 22px;
+			background: #000;
+			border-radius: 50%;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			justify-self: center;
+			align-self: center;
+		}
+		.tl {
+			grid-area: 1 / 1;
+		}
+		.tc {
+			grid-area: 1 / 2;
+		}
+		.tr {
+			grid-area: 1 / 3;
+		}
+
+		.ml {
+			grid-area: 2 / 1;
+		}
+		.mc {
+			grid-area: 2 / 2;
+		}
+		.mr {
+			grid-area: 2 / 3;
+		}
+
+		.bl {
+			grid-area: 3 / 1;
+		}
+		.bc {
+			grid-area: 3 / 2;
+		}
+		.br {
+			grid-area: 3 / 3;
+		}
+	}
+
+	.divider {
+		height: 4px;
+		background: #0c0c0c;
+		margin: 0 8px;
+	}
+}
