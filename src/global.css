@@ -3,10 +3,20 @@
 body {
 	margin: 0;
 	height: 100dvh;
-    background: #ffffff;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.81) 0%, rgba(4, 117, 32, 1) 68%);	display: flex;
+	background: #ffffff;
+	background: radial-gradient(
+		circle,
+		rgba(255, 255, 255, 0.81) 0%,
+		rgba(4, 117, 32, 1) 68%
+	);
+	display: flex;
 	justify-content: center;
 	align-items: center;
+}
+.app {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: repeat(10, auto);
 }
 
 .domino {
